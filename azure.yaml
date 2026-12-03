@@ -27,6 +27,8 @@ services:
             AZURE_AI_PROJECT_ENDPOINT: ${FOUNDRY_PROJECT_ENDPOINT}
             PYTHONNOUSERSITE: "1"
             WORKSHOP_RESOURCE_PREFIX: ${WORKSHOP_RESOURCE_PREFIX}
+            MCP_SERVER_LABEL: ${MCP_SERVER_LABEL}   # <-- added
+            MCP_SERVER_URL: ${MCP_SERVER_URL}       # <-- added
         host: azure.ai.agent
         kind: hosted
         language: python
@@ -38,6 +40,7 @@ services:
                 - Responses Protocol
                 - Travel Assistant
                 - Function Tools
+                - MCP Tools
         name: juan-travel-buddy
         project: travel_assistant
         protocols:
