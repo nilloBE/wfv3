@@ -37,6 +37,7 @@ services:
                 - Azure AI AgentServer
                 - Responses Protocol
                 - Travel Assistant
+                - Function Tools
         name: juan-travel-buddy
         project: travel_assistant
         protocols:
