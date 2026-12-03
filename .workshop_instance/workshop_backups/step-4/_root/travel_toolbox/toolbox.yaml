@@ -15,5 +15,5 @@ tools:
   - type: mcp
     # OctoTrip Flights MCP — public and anonymous, so no connection/auth is needed.
     server_label: octotrip-flights
-    server_url: "https://mcp.octotrip.app/flights/mcp"
+    server_url: "https://c91w6v04-8931.uks1.devtunnels.ms/mcp"
     require_approval: "never"

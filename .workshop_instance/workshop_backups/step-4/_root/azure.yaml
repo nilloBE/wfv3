@@ -3,9 +3,7 @@
 # azure.yaml — the single Azure Developer CLI (azd) file that describes how
 # TravelBuddy is configured and deployed to Microsoft Foundry.
 # It lives at the repo root (a sibling of travel_assistant/) and you keep
-# editing this same file in later steps. This solution folder holds the
-# travel_assistant/ files flat, so copy azure.yaml to your repo root.
-# Reference (every field explained):
+# editing this same file in later steps. Reference (every field explained):
 # https://learn.microsoft.com/azure/foundry/agents/concepts/azure-yaml-reference
 requiredVersions:
   azd: ">=1.37.0"
@@ -39,8 +37,8 @@ services:
     # <your-prefix> with your WORKSHOP_RESOURCE_PREFIX (letters, digits, and
     # hyphens only) so it stays unique in a shared project and
     # .workshop/scripts/cleanup.py can find it.
-    name: <your-prefix>-travel-buddy
-    description: TravelBuddy with local function tools plus the OctoTrip Flights MCP server for live flight search.
+    name: juan-travel-buddy
+    description: TravelBuddy with local function tools plus a Foundry Toolbox that bundles web search, Code Interpreter, and the OctoTrip Flights MCP server.
     metadata:
       tags:
         - Agent Framework
@@ -50,6 +48,7 @@ services:
         - Travel Assistant
         - Function Tools
         - MCP Tools
+        - Toolbox Tools
     protocols:
       - protocol: responses
         version: 2.0.0
@@ -61,8 +60,7 @@ services:
       AZURE_AI_PROJECT_ENDPOINT: ${FOUNDRY_PROJECT_ENDPOINT}
       AZURE_AI_MODEL_DEPLOYMENT_NAME: ${AZURE_AI_MODEL_DEPLOYMENT_NAME}
       WORKSHOP_RESOURCE_PREFIX: ${WORKSHOP_RESOURCE_PREFIX}
-      MCP_SERVER_LABEL: ${MCP_SERVER_LABEL}
-      MCP_SERVER_URL: ${MCP_SERVER_URL}
+      TOOLBOX_ENDPOINT: ${TOOLBOX_ENDPOINT}
     container:
       resources:
         cpu: "0.25"
